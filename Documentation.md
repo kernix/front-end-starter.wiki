@@ -39,7 +39,6 @@ src:
 
 
 ## Installation
-
 Voir le README pour voir rapidement comment lancer le starter (https://github.com/jbphamkernix/Front-End-Framework/blob/develop/README.md)
 
 ## Convention de la syntaxe du CSS
@@ -49,4 +48,13 @@ Voir le README pour voir rapidement comment lancer le starter (https://github.co
 `<nom>-title`
 `<nom>-text`
 `<nom>-link `
+
+#JS
+
+## Less
+### Icon Font
+### Typo Font
+### Favicon 
+
+
 
