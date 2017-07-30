@@ -49,7 +49,7 @@ Voir le README pour voir rapidement comment lancer le starter (https://github.co
 `<nom>-text`
 `<nom>-link `
 
-#JS
+## JS
 
 ## Less
 ### Icon Font
