@@ -41,7 +41,7 @@ README.md
 ## Installation
 Voir le README pour voir rapidement comment lancer le starter (https://github.com/jbphamkernix/Front-End-Framework/blob/develop/README.md)
 
-## Convention de la syntaxe du CSS
+## LESS
 `<nom>-wrap ex: home-wrap`
 `<nom>-section ex: search-section`
 `<nom>-block`
@@ -51,10 +51,12 @@ Voir le README pour voir rapidement comment lancer le starter (https://github.co
 
 ## JS
 
-## Less
-### Icon Font
+## Gulp
+### Icon Font & Lib Icon Font
 ### Typo Font
+### Img
 ### Favicon 
+### Copy des vendors
 
 
 
