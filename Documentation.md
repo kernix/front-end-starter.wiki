@@ -33,8 +33,8 @@ src/
     yarn.lock
 README.md
 ```
-* dist: dossier regroupant le CSS, le JS
-* docs: dossier de documentation sur les principaux composants du starter(Bouton, input,...) 
+* **dist**: dossier regroupant le CSS et JS (compilé et minifié) et les vendors.
+* **docs**: dossier de documentation sur les principaux composants du starter(Bouton, input,...) 
 src:
 
 
