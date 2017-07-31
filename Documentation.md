@@ -3,7 +3,7 @@
 ## Présentation
 Le Starter Front-End est un outil qui permet rapidement d'installer un process de développement front-end sur n'importe quel type de projet ou de commencer un projet d'intégration sous php.
 
-## Prerequisites
+## Prérequis
 
 * [Node.js](https://nodejs.org/en/) (>=6.9.1)
 > We recommend using [NVM](https://github.com/creationix/nvm#install-script) to install and manage Node.js
