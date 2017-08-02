@@ -42,6 +42,7 @@ src/
     package.json
     yarn.lock
 README.md
+.gitignore
 ```
 * **dist**: dossier regroupant le CSS et JS (compilé et minifié) et les vendors.
 * **docs**: dossier de documentation sur les principaux composants du starter (Bouton, input,...) 
@@ -58,8 +59,8 @@ Le [README du développement front-end](https://github.com/kernix/front-end-star
 #### Instructions sur le [README](https://github.com/kernix/front-end-starter/blob/develop/README.md) pour un projet
 1. **Copier** le README du développement front-end à la place qui convient pour le projet.
 2. **Ajouter** au [README](https://github.com/kernix/boilerplates/tree/master/workflow) du projet (Lien du doc du README du projet [ici](https://drive.google.com/drive/folders/0B_8vajy_hJ_obmV6MWhFaVhiNFE)):
-	* Dans la section **Installation**, mettre les instructions de la section **Start the project (Front-End)** du [README](https://github.com/kernix/front-end-starter/blob/develop/README.md) du front-end.
-	* Dans la section **Documentation**, mettre la phase :
+	* Dans la section **Installation**, rajouter les instructions de la section **Start the project (Front-End)** du [README](https://github.com/kernix/front-end-starter/blob/develop/README.md) du front-end.
+	* Dans la section **Documentation**, rajouter la phase :
 
 > Pour des informations complémentaires au développement front-end voir le README du dossier `src`.  
  
@@ -78,6 +79,6 @@ Si le projet comporte développement front et du middle
 1. Créer un dossier `common` , `front` et `middle` pour le dossier `src/less` (le dossier n'est pas nécéssaire pour le dossier `src/js/`) 
 > Créer ses dossier permettent de séparer le processus de développement pour le middle et le front mais aussi de regrouper ce qui commun aux deux parties dans le dossier `common`
 
-2. Renommner les d
+2. Renommer les d
 
 3. Gulp
