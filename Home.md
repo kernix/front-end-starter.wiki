@@ -1,1 +1,71 @@
-Welcome to the front-end-starter wiki!
+# Documentation du Starter Front-End
+## Présentation
+Le Starter Front-End est un outil qui permet rapidement d'installer un process de développement front-end sur n'importe quel type de projet ou de commencer un projet d'intégration sous php.
+**Le starter a pour socle le framework [Bootstrap](http://getbootstrap.com/).**
+
+## Prérequis
+* [Homebrew](https://brew.sh/index_fr.html) (>=6.9.1)
+> Il est recommandé d'utiliser pour installer et gérer les packages pour macOS.
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+* [Node.js](https://nodejs.org/en/) (>=6.9.1)
+> brew install node
+* [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (3.9.x)
+> npm install gulp -g
+* [Less](http://lesscss.org)(v2.7.2)
+> npm install less -g
+* [Yarn](https://yarnpkg.com/en/docs/install) (>=0.27.5)
+> brew install yarn
+
+## Technologies et frameworks utilisés:
+- [Bootstrap](http://getbootstrap.com/) (v3.3.7)
+- [Jquery](http://getbootstrap.com/) (v3.2.1)
+
+## Arborescence 
+```
+dist/
+├── css/
+├── js/
+├── vendor/
+├── ...
+docs/
+src/
+├── fonts/
+├── gulp/
+├── img/
+├── less/
+│   ├── ...
+│   ├── main.less
+└── js/
+    ├── main.js
+    gulpfile.js
+    package-lock.json
+    package.json
+    yarn.lock
+README.md
+```
+* **dist**: dossier regroupant le CSS et JS (compilé et minifié) et les vendors.
+* **docs**: dossier de documentation sur les principaux composants du starter (Bouton, input,...) 
+* **src**: dossier regroupant l'ensemble des fonctionnalités pour de développement front-end (fonts, js, less, gulp-webpack, gulp, etc)
+
+## Installation
+> Le starter facilite le processus d'installation du développement Front-End afin qu'il s'adapte à n'importe quel type de projet.
+
+Par défaut, le dossier `dist` est ignoré mais ne pas le faire pour le projet.
+
+### 1. README (Front-End) 
+Le [README du développement front-end](https://github.com/kernix/front-end-starter/blob/develop/README.md)  regroupe des informations générales pour gérer et installer le process d'intégration et des packages.
+
+#### Instructions sur le [README](https://github.com/kernix/front-end-starter/blob/develop/README.md) pour un projet
+1. **Copier** le README du développement front-end à la place qui convient pour le projet.
+2. **Ajouter** au [README](https://github.com/kernix/boilerplates/tree/master/workflow) du projet (Lien du doc du README du projet [ici](https://drive.google.com/drive/folders/0B_8vajy_hJ_obmV6MWhFaVhiNFE)):
+	* Dans la section **Installation**, mettre les instructions de **`Start the project (Front-End)**.
+	* Dans la section **Documentation**, mettre la phase `Pour des informations complémentaires au développement front-end voir le README du dossier`.  
+ 
+### 2. Gitignore 
+**Ajoute** le gitignore du [développement front-end](https://github.com/kernix/front-end-starter/blob/develop/.gitignore) avec celle du projet.
+
+### 3. Le dossier `src`
+#### Instructions sur le dossier `src`
+1. **Copier** le dossier `src` à la place qui convient pour le projet.
+2. 
+3. **Adapter** le process (Pour plus d'informations voir les pages
