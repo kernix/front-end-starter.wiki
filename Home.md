@@ -59,13 +59,15 @@ Le [README du développement front-end](https://github.com/kernix/front-end-star
 1. **Copier** le README du développement front-end à la place qui convient pour le projet.
 2. **Ajouter** au [README](https://github.com/kernix/boilerplates/tree/master/workflow) du projet (Lien du doc du README du projet [ici](https://drive.google.com/drive/folders/0B_8vajy_hJ_obmV6MWhFaVhiNFE)):
 	* Dans la section **Installation**, mettre les instructions de **`Start the project (Front-End)**.
-	* Dans la section **Documentation**, mettre la phase `Pour des informations complémentaires au développement front-end voir le README du dossier`.  
+	* Dans la section **Documentation**, mettre la phase 
+
+> Pour des informations complémentaires au développement front-end voir le README du dossier `src`.  
  
 ### 2. Gitignore 
-**Ajoute** le gitignore du [développement front-end](https://github.com/kernix/front-end-starter/blob/develop/.gitignore) avec celle du projet.
+**Ajouter** dans le gitignore du projet le [gitignore du développement front-end](https://github.com/kernix/front-end-starter/blob/develop/.gitignore).
 
 ### 3. Le dossier `src`
 #### Instructions sur le dossier `src`
 1. **Copier** le dossier `src` à la place qui convient pour le projet.
-2. 
-3. **Adapter** le process (Pour plus d'informations voir les pages
+2. **Adapter** le process de développement (Pour plus d'informations sur gulp voir la page ..???)
+3. **Lancer** `npm start` ou `npm run start:dev` pour voir si l'installation fonctionne.  
