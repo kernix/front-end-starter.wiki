@@ -45,22 +45,21 @@ README.md
 ```
 * **dist**: dossier regroupant le CSS et JS (compilé et minifié) et les vendors.
 * **docs**: dossier de documentation sur les principaux composants du starter (Bouton, input,...) 
-* **src**:
-
-## Readme SRC
-
-D
+* **src**: dossier regroupant l'ensemble des fonctionnalités pour de développement front-end (fonts, js, less, gulp-webpack, gulp, etc)
 
 ## Installation
+### Readme 
 Voir le README pour voir rapidement comment lancer le starter (https://github.com/jbphamkernix/Front-End-Framework/blob/develop/README.md)
 
-## LESS
-`<nom>-wrap ex: home-wrap`
-`<nom>-section ex: search-section`
-`<nom>-block`
-`<nom>-title`
-`<nom>-text`
-`<nom>-link `
+### SRC
+
+## Syntaxe CSS
+* `<nom>-wrap ex: home-wrap`
+* `<nom>-section ex: search-section`
+* `<nom>-block`
+* `<nom>-title`
+* `<nom>-text`
+* `<nom>-link `
 
 ## JS
 
