@@ -72,7 +72,7 @@ Le [README du développement front-end](https://github.com/kernix/front-end-star
 2. **Adapter** le process de développement (Pour plus d'informations sur gulp voir la page ..???)
 3. **Lancer** `npm start` ou `npm run start:dev` pour voir si l'installation fonctionne.  
 
-#### Projet avec Middle et Front
+### 4. Projet avec Middle et Front
 Si le projet comporte développement front et du middle 
 
 1. Créer un dossier `common` , `front` et `middle` pour le dossier `src/less` (le dossier n'est pas nécéssaire pour le dossier `src/js/`) 
