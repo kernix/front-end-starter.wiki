@@ -1,6 +1,7 @@
 # Documentation du Starter Front-End
 ## Présentation
 Le Starter Front-End est un outil qui permet rapidement d'installer un process de développement front-end sur n'importe quel type de projet ou de commencer un projet d'intégration sous php.
+**Le starter a pour socle le framework [Bootstrap](http://getbootstrap.com/).**
 
 ## Prérequis
 * [Homebrew](https://brew.sh/index_fr.html) (>=6.9.1)
@@ -10,15 +11,14 @@ Le Starter Front-End est un outil qui permet rapidement d'installer un process d
 > brew install node
 * [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (3.9.x)
 > npm install gulp -g
-* [Less](http://lesscss.org)
+* [Less](http://lesscss.org)(v2.7.2)
 > npm install less -g
 * [Yarn](https://yarnpkg.com/en/docs/install) (>=0.27.5)
 > brew install yarn
 
-## Frameworks utilisées:
-- Bootstrap (http://getbootstrap.com/)
-JQUERY
-- Gulp (http://gulpjs.com/)
+## Technologies et frameworks utilisés:
+- [Bootstrap](http://getbootstrap.com/) (v3.3.7)
+- [Jquery](http://getbootstrap.com/) (v3.2.1)
 
 ## Arborescence 
 ```
