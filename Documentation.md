@@ -1,23 +1,24 @@
 # Documentation du Starter Front-End
-
 ## Présentation
 Le Starter Front-End est un outil qui permet rapidement d'installer un process de développement front-end sur n'importe quel type de projet ou de commencer un projet d'intégration sous php.
 
 ## Prérequis
-
+* [Homebrew](https://brew.sh/index_fr.html) (>=6.9.1)
+> Il est recommandé d'utiliser pour installer et gérer les packages pour macOS.
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 * [Node.js](https://nodejs.org/en/) (>=6.9.1)
-> We recommend using [NVM](https://github.com/creationix/nvm#install-script) to install and manage Node.js
-* [gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (3.9.x)
-> $ npm install gulp --global
-* [Yarn](https://yarnpkg.com/en/docs/install) (>=0.16.1)
-> $ curl -o- -L https://yarnpkg.com/install.sh | bash
+> brew install node
+* [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (3.9.x)
+> npm install gulp -g
+* [Less](http://lesscss.org)
+> npm install less -g
+* [Yarn](https://yarnpkg.com/en/docs/install) (>=0.27.5)
+> brew install yarn
 
-## Technologies et Frameworks utilisées:
+## Frameworks utilisées:
 - Bootstrap (http://getbootstrap.com/)
-- LESS (http://lesscss.org)
+JQUERY
 - Gulp (http://gulpjs.com/)
-- Yarn (https://yarnpkg.com/fr/)  
-- npm (https://www.npmjs.com/)
 
 ## Arborescence 
 ```
