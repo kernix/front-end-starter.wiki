@@ -1,3 +1,4 @@
+
 Le fichier principal est **gulpfile.js** qui regroupe l'ensemble des différentes tâches gulp.
 
 Le dossier **src/gulp/** contient les différentes fontions gulp (less, webpack, favicon, ...).
@@ -39,16 +40,16 @@ gulp.task('webpack:main', require('./gulp/webpack')(gulp, plugins, 'main', '../d
 ``
 
 ## Icon Font
-> La tâche **webpack** va minifier et cleaner le js final. Elle alerte s'il y a une erreur de syntaxe.
+> La tâche **Icon Font** 
 
 ## Typo Font
-> La tâche **webpack** va minifier et cleaner le js final. Elle alerte s'il y a une erreur de syntaxe.
+> La tâche **Typo Font**
 
 ## Images  
 > La tâche **img** va compressé les imgs du dossier `src/img/data-img/` et le résult se trouve dans le dossier **dist/img/**.
 
 ## Favicon
-> La tâche **webpack** va minifier et cleaner le js final. Elle alerte s'il y a une erreur de syntaxe.
+> La tâche **favicon** va générer l'ensemble des formats des favicons à partir du favicon modèles (`src/img/favicon/favicon.png`) qui doit faire au minimum **260x260**. Les fichiers seront dans `dist/img/favicons`. Le code html sera dans index.php.
 
 ## Copy des vendors
 > La tâche copie les vendors de **src/node_modules/** qui ont été installés par **yarn add ..** (ex:yarn add boostrap).
