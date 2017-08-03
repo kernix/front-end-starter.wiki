@@ -1,7 +1,8 @@
 
+# Informations sur les tâches gulp
 Le fichier principal est **gulpfile.js** qui regroupe l'ensemble des différentes tâches gulp.
 
-Le dossier **src/gulp/** contient les différentes fontions gulp (less, webpack, favicon, ...).
+Le dossier **src/gulp/** contient les différentes fonctions gulp (less, webpack, favicon, ...).
 
 > Les tâches sont à adapter pour chaque projet en particulier pour le **chemin des fichiers** et **dupliquer des tâches**.
 
@@ -40,20 +41,20 @@ gulp.task('webpack:main', require('./gulp/webpack')(gulp, plugins, 'main', '../d
 ``
 
 ## Icon Font
-> La tâche **Icon Font** 
+> La tâche **Icon Font**
 
 ## Typo Font
 > La tâche **Typo Font**
 
 ## Images  
-> La tâche **img** va compressé les imgs du dossier `src/img/data-img/` et le résult se trouve dans le dossier **dist/img/**.
+> La tâche **img** va compressé les images du dossier `src/img/data-img/` et le résultat se trouve dans le dossier **dist/img/**.
 
 ## Favicon
 > La tâche **favicon** va générer l'ensemble des formats des favicons à partir du favicon modèles (`src/img/favicon/favicon.png`) qui doit faire au minimum **260x260**. Les fichiers seront dans `dist/img/favicons`. Le code html sera dans index.php.
 
 ## Copy des vendors
-> La tâche copie les vendors de **src/node_modules/** qui ont été installés par **yarn add ..** (ex:yarn add boostrap).
-1. **Rajouter** dans le fichier `src/gulp/copy-vendor.js` les chemins des vendors installés pour que gulp puisse copier dans le dossier **dist/vendor/.
+> La tâche copie les vendors de **src/node_modules/** qui ont été installés par **yarn add ..** (ex:yarn add bootstrap).
+1. **Rajouter** dans le fichier `src/gulp/copy-vendor.js` les chemins des vendors installés pour que gulp puisse copier dans le dossier **dist/vendor/**.
 2. **Lancer la tâche et vérifier** si les fichiers ont été copiés.
 
 ## Watch
