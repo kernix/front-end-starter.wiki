@@ -72,7 +72,7 @@ Le [README du développement front-end](https://github.com/kernix/front-end-star
 ### 3. Le dossier `src`
 #### Instructions sur le dossier `src`
 1. **Copier** le dossier `src` à la place qui convient pour le projet.
-2. **Adapter** le process de développement (Pour plus d'informations sur gulp voir la page ..???)
+2. **Adapter** le process de développement (Pour plus d'informations sur gulp voir la page [Informations sur les tâches gulp] (https://github.com/kernix/front-end-starter/wiki/Informations-sur-les-t%C3%A2ches-gulp))
 3. **Lancer** `npm start` ou `npm run start:dev` pour voir si l'installation fonctionne.  
 
 ### 4. Projet avec un middle et un front
