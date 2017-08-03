@@ -1,17 +1,59 @@
-Le fichier principal est `gulpfile.js` qui regroupe l'ensemble des différentes tâches gulp.
+Le fichier principal est **gulpfile.js** qui regroupe l'ensemble des différentes tâches gulp.
 
-Le dossier `src/gulp` contient les différentes fontions gulp (less, webpack, favicon, ...)
+Le dossier **src/gulp/** contient les différentes fontions gulp (less, webpack, favicon, ...).
+
+> Les tâches sont à adapter pour chaque projet en particulier pour le **chemin des fichiers** et **dupliquer des tâches**.
 
 ## Less
-La tâche `less` 
-```
+> La tâche **less** va créer un source map, compilé le less en rajoutant les autoprefixer et cleaner et minifier le css final. Elle alerte s'il y a une erreur de syntaxe.
+Les fichiers finaux se retrouvent dans le dossier **dist/css/** et nommer **theme.min.css**.
+
+Ex:
+La tâche principale:
+``
+gulp.task('less', function (cb) {
+  plugins.runSequence('less:front', cb);
+});
+``
+
+La sous tâche appelle la fonction less (src/gulp/less.js):
+``
 gulp.task('less:front', require('./gulp/less')(gulp, plugins, 'theme', '../dist/css', false));
-```
+``
 
 ## Webpack
-## Icon Font & Lib Icon Font
-## Typo Font
-## Img
-## Favicon
-## Copy des vendors
+> La tâche **webpack** va minifier et cleaner le js final. Elle alerte s'il y a une erreur de syntaxe.
+Le fichiers final se retrouve dans le dossier **dist/js/** et nommer **main.min.js**.
 
+Ex:
+La tâche principale:
+``
+gulp.task('webpack', function (cb) {
+  plugins.runSequence('webpack:main', cb);
+});
+``
+
+La sous tâche appelle la fonction webpack (src/gulp/wepack.js):
+``
+gulp.task('webpack:main', require('./gulp/webpack')(gulp, plugins, 'main', '../dist/js'));
+``
+
+## Icon Font
+> La tâche **webpack** va minifier et cleaner le js final. Elle alerte s'il y a une erreur de syntaxe.
+
+## Typo Font
+> La tâche **webpack** va minifier et cleaner le js final. Elle alerte s'il y a une erreur de syntaxe.
+
+## Images  
+> La tâche **img** va compressé les imgs du dossier `src/img/data-img/` et le résult se trouve dans le dossier **dist/img/**.
+
+## Favicon
+> La tâche **webpack** va minifier et cleaner le js final. Elle alerte s'il y a une erreur de syntaxe.
+
+## Copy des vendors
+> La tâche copie les vendors de **src/node_modules/** qui ont été installés par **yarn add ..** (ex:yarn add boostrap).
+1. **Rajouter** dans le fichier `src/gulp/copy-vendor.js` les chemins des vendors installés pour que gulp puisse copier dans le dossier **dist/vendor/.
+2. **Lancer la tâche et vérifier** si les fichiers ont été copiés.
+
+## Watch
+> La tâche **watch** regarde s'il y a des modification sur les fichiers **less** et **js** et alerte s'il y a une erreur.
