@@ -1,7 +1,7 @@
 # Documentation du Starter Front-End
 ## Présentation
 Le Starter Front-End est un outil qui permet rapidement d'installer un process de développement front-end sur n'importe quel type de projet ou de commencer un projet d'intégration sous php.
-**Le starter a pour socle le framework [Bootstrap](http://getbootstrap.com/).**
+> **Le starter a pour socle le framework [Bootstrap](http://getbootstrap.com/).**
 
 ## Prérequis
 * [Homebrew](https://brew.sh/index_fr.html) (>=6.9.1)
@@ -53,6 +53,8 @@ README.md
 
 Par défaut, le dossier `dist` est ignoré du git mais ne pas le faire pour le projet.
 
+Les instructions suivantes sont des règles générales qui peuvent être adaptées au projet convenu.
+
 ### 1. README (Front-End) 
 Le [README du développement front-end](https://github.com/kernix/front-end-starter/blob/develop/README.md)  regroupe des informations générales pour gérer et installer le process d'intégration et des packages.
 
@@ -73,12 +75,14 @@ Le [README du développement front-end](https://github.com/kernix/front-end-star
 2. **Adapter** le process de développement (Pour plus d'informations sur gulp voir la page ..???)
 3. **Lancer** `npm start` ou `npm run start:dev` pour voir si l'installation fonctionne.  
 
-### 4. Projet avec Middle et Front
-Si le projet comporte développement front et du middle 
+### 4. Projet avec un middle et un front
+Si le projet comporte développement front et middle, il faut: 
 
-1. Créer un dossier `common` , `front` et `middle` pour le dossier `src/less` (le dossier n'est pas nécéssaire pour le dossier `src/js/`) 
-> Créer ses dossier permettent de séparer le processus de développement pour le middle et le front mais aussi de regrouper ce qui commun aux deux parties dans le dossier `common`
+1. **Créer** les dossiers `common` , `front` et `middle` pour le dossier `src/less/` et `src/js` (le dossier `common` n'est pas nécéssaire pour le dossier `src/js/`) 
+> Créer ses dossier permettent de séparer le processus de développement pour le middle et le front mais aussi de regrouper ce qui commun aux deux parties dans le dossier `common`.
 
-2. Renommer les d
+2. **Renommer et dupliquer** les fichiers less et js
+> Il faudra renommer `theme.less` en `front.less` et dupliquer les fichiers qui conviennent pour le dossier `middle` dont le fichier principale sera `middle.less`. Idem pour le js.
 
-3. Gulp
+3. **Modifier** le gulpfile.js
+>  Dupliquer et modifier les tâches `less` et `js` du `src/gulpfile.js`. Modifier aussi la tâche `watch`. 
