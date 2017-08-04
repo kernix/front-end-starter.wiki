@@ -39,13 +39,11 @@ gulp.task('webpack:main', require('./gulp/webpack')(gulp, plugins, 'main', '../d
 ``
 
 ## Icon Font
-> La tâche **Icon Font** génére une font d'icone à partir de svg placer `src/fonts/iconfont`.
+> La tâche **Icon Font** génére une font d'icone à partir des svg placer dans le dossier `src/fonts/iconfont/`. Cette tâche va aussi créer un fichier less: **src/less/components/iconfont.less**.
 
-> Attention http://fontastic.me/faq Section
+LESS : pour récupérer l'icone dans un autre fichier less utiliser la règle `icon(nom_de_icon)`. Ex: .icon(kernix);
 
-Exporting a SVG file from Illustrator
-
-
+ATTENTION : les svg doient être exporter dans un format précis (voir http://fontastic.me/faq > Section 'Exporting a SVG file from Illustrator')
 
 ## Typo Font
 > La tâche **Typo Font** va généré tous les formats de fonts compatibles dont le modèle doit se trouver `src/fonts/main` et le résultat se trouve dans `dist/fonts`.
