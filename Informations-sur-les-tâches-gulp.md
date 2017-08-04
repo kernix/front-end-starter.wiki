@@ -39,7 +39,7 @@ gulp.task('webpack:main', require('./gulp/webpack')(gulp, plugins, 'main', '../d
 ``
 
 ## Icon Font
-> La tâche **Icon Font** génére une font d'icone à partir des svg placer dans le dossier `src/fonts/iconfont/`. Cette tâche va aussi créer un fichier less: **src/less/components/iconfont.less**.
+> La tâche **Icon Font** génère une font d'icone à partir des svg placer dans le dossier `src/fonts/iconfont/`. Cette tâche va aussi créer un fichier less: **src/less/components/iconfont.less**.
 
 LESS : pour récupérer l'icone dans un autre fichier less utiliser la règle `icon(nom_de_icon)`. Ex: .icon(kernix);
 
