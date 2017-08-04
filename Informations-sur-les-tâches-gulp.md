@@ -1,5 +1,3 @@
-
-# Informations sur les tâches gulp
 Le fichier principal est **gulpfile.js** qui regroupe l'ensemble des différentes tâches gulp.
 
 Le dossier **src/gulp/** contient les différentes fonctions gulp (less, webpack, favicon, ...).
@@ -41,10 +39,16 @@ gulp.task('webpack:main', require('./gulp/webpack')(gulp, plugins, 'main', '../d
 ``
 
 ## Icon Font
-> La tâche **Icon Font**
+> La tâche **Icon Font** génére une font d'icone à partir de svg placer `src/fonts/iconfont`.
+
+> Attention http://fontastic.me/faq Section
+
+Exporting a SVG file from Illustrator
+
+
 
 ## Typo Font
-> La tâche **Typo Font**
+> La tâche **Typo Font** va généré tous les formats de fonts compatibles dont le modèle doit se trouver `src/fonts/main` et le résultat se trouve dans `dist/fonts`.
 
 ## Images  
 > La tâche **img** va compressé les images du dossier `src/img/data-img/` et le résultat se trouve dans le dossier **dist/img/**.
