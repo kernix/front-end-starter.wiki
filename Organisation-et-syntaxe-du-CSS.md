@@ -1,6 +1,7 @@
 
 ## Hiérarchie des fichiers
-> 
+> Dans le dossier /src/less/box
+
 
 ## Commentaire CSS
 Conseils sur les commentaires :
@@ -18,12 +19,6 @@ Ex: // Title
 > Utiliser des **class** en priorité par rapport au attribut html.
 
 > Eviter d'utiliser la class du body mais créer plutôt une div avec la class home-wrap. 
-
-
-## Hiérarchie des fichiers
-
-
-Dans le dossier /src/less/box
 
 ## Syntaxe LESS
 * `<nom>-wrap ex: home-wrap`
