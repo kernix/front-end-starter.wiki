@@ -7,7 +7,7 @@
 Conseils sur les commentaires :
 > Ajouter à la première ligne d'un nouveau fichier less, le nom de la page en commentaire.
 
-ex: /* ---- Home ---- */
+Ex: /* ---- Home ---- */
 
 > Mettre des commentaires 
 
