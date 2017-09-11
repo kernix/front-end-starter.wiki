@@ -1,9 +1,14 @@
+L'intégration se base sur le less de bootstrap par conséquent le stater utilise les variables de bootstrap afin qu'il est moins de surcharge css.
+
 
 ## Hiérarchie des fichiers
 >  Tout les fichiers du dossier /src/less/layouts doivent être des sections complètes d'intégration qui peut être réutiliser sur l'ensemble du site. Ex: header.less
 
-> Tout les fichiers du dossier /src/less/components doivent être des composants de formes. ex: buttons.less
+> Tout les fichiers du dossier /src/less/components doivent être des composants de formes. Ex: buttons.less
 
+> Le dossier /src/less/mixins comprend tous les mixins. Ex: flex.less
+
+> Tout les fichiers du dossier /src/less/pages doivent être l'intégration des éléments spécifiques à la page. Ex: home.less
 
 ## Commentaire CSS
 Conseils sur les commentaires :
