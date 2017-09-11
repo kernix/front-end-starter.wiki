@@ -1,5 +1,6 @@
 L'intégration se base sur le less de bootstrap par conséquent le stater utilise les variables de bootstrap afin qu'il est moins de surcharge css.
 
+** Adapter les règles suivantes aux projets(framework, css) afin que l'intégration soit le plus clean **
 
 ## Hiérarchie des fichiers
 >  Tout les fichiers du dossier /src/less/layouts doivent être des sections complètes d'intégration qui peut être réutiliser sur l'ensemble du site. Ex: header.less
@@ -35,3 +36,5 @@ Ex: // Title
 * `<nom>-title`
 * `<nom>-text`
 * `<nom>-link `
+
+
