@@ -1,6 +1,8 @@
 
 ## Hiérarchie des fichiers
-> Dans le dossier /src/less/box
+>  Tout les fichiers du dossier /src/less/layouts doivent être des sections complètes d'intégration qui peut être réutiliser sur l'ensemble du site. Ex: header.less
+
+> Tout les fichiers du dossier /src/less/components doivent être des composants de formes. ex: buttons.less
 
 
 ## Commentaire CSS
@@ -21,6 +23,7 @@ Ex: // Title
 > Eviter d'utiliser la class du body mais créer plutôt une div avec la class home-wrap. 
 
 ## Syntaxe LESS
+
 * `<nom>-wrap ex: home-wrap`
 * `<nom>-section ex: search-section`
 * `<nom>-block`
