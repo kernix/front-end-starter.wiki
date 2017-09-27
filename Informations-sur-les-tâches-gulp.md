@@ -66,6 +66,14 @@ Lancer la tâche font:typo de gulp.
 ## Favicon
 > La tâche **favicon** va générer l'ensemble des formats des favicons à partir du favicon modèles (`src/img/favicon/favicon.png`) qui doit faire au minimum **260x260**. Les fichiers seront dans `dist/img/favicons`. Le code html sera dans index.php.
 
+Dans gulpfile.js, décommenter
+
+gulp.task('favicon:img', require('./gulp/favicons')(gulp, plugins));
+gulp.task('favicon:code', require('./gulp/faviconsCode')(gulp, plugins));
+
+Lancer la tâche, favion de gulp.
+
+
 ## Copy des vendors
 > La tâche copie les vendors de **src/node_modules/** qui ont été installés par **yarn add ..** (ex:yarn add bootstrap).
 1. **Rajouter** dans le fichier `src/gulp/copy-vendor.js` les chemins des vendors installés pour que gulp puisse copier dans le dossier **dist/vendor/**.
