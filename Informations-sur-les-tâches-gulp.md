@@ -46,6 +46,8 @@ LESS : pour récupérer l'icone dans un autre fichier less utiliser la règle `i
 ATTENTION : les svg doient être exporter dans un format précis (voir http://fontastic.me/faq > Section 'Exporting a SVG file from Illustrator')
 
 ## Typo Font
+Au préalable installer : brew install fontforge
+
 > La tâche **Typo Font** va généré tous les formats de fonts compatibles dont le modèle doit se trouver `src/fonts/main` et le résultat se trouve dans `dist/fonts/main`.
 Renommer `dist/fonts/main` par `dist/fonts/Nom_de_la_font`.
 
