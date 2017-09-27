@@ -49,8 +49,14 @@ ATTENTION : les svg doient être exporter dans un format précis (voir http://fo
 > La tâche **Typo Font** va généré tous les formats de fonts compatibles dont le modèle doit se trouver `src/fonts/main` et le résultat se trouve dans `dist/fonts/main`.
 Renommer `dist/fonts/main` par `dist/fonts/Nom_de_la_font`.
 
-Décommenter après (// Fonts (Typo)), l'une des tâches( à adapter aux différentes font-weight) 
+Dans le fichier src/less/components/fonts.less:
+Décommenter après (// Fonts (Typo)), l'une des tâches(à adapter aux différentes font-weight) 
 Ex:.font-face('../fonts/Nom_de_la_font/', 'Nom_de_la_font', 'Regular', 400, 'normal');
+
+Dans le fichier src/gulpfile.js:
+Décommenter la ligne `gulp.task('font:typo', require('./gulp/fontTypo')(gulp, plugins));`
+
+Lancer la tâche font:typo de gulp.
 
 ## Images  
 > La tâche **img** va compressé les images du dossier `src/img/data-img/` et le résultat se trouve dans le dossier **dist/img/**.
