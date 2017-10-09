@@ -1,4 +1,4 @@
-L'intégration se base sur le less de bootstrap par conséquent le stater utilise les variables de bootstrap afin qu'il est moins de surcharge css.
+L'intégration se base sur le less de bootstrap par conséquent le starter utilise les variables de bootstrap afin qu'il est moins de surcharge css.
 
 ** Adapter les règles suivantes aux projets(framework, css) afin que l'intégration soit le plus clean **
 
