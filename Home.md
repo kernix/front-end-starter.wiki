@@ -46,7 +46,7 @@ README.md
 ```
 * **dist**: dossier regroupant le CSS et JS (compilé et minifié) et les vendors.
 * **docs**: dossier de documentation sur les principaux composants du starter (Bouton, input,...) 
-* **src**: dossier regroupant l'ensemble des fonctionnalités pour de développement front-end (fonts, js, less, gulp-webpack, gulp, etc)
+* **src**: dossier regroupant l'ensemble des fonctionnalités pour le développement front-end (fonts, js, less, gulp-webpack, gulp, etc)
 
 ## Installation
 > Le starter facilite le processus d'installation du développement Front-End afin qu'il s'adapte à n'importe quel type de projet.
@@ -62,7 +62,7 @@ Le [README du développement front-end](https://github.com/kernix/front-end-star
 1. **Copier** le README du développement front-end à la place qui convient pour le projet.
 2. **Ajouter** au [README](https://github.com/kernix/boilerplates/tree/master/workflow) du projet (Lien du doc du README du projet [ici](https://drive.google.com/drive/folders/0B_8vajy_hJ_obmV6MWhFaVhiNFE)):
 	* Dans la section **Installation**, rajouter les instructions de la section **Start the project (Front-End)** du [README](https://github.com/kernix/front-end-starter/blob/develop/README.md) du front-end.
-	* Dans la section **Documentation**, rajouter la phase :
+	* Dans la section **Documentation**, rajouter la phrase :
 
 > Pour des informations complémentaires au développement front-end voir le README du dossier `src`.  
  
@@ -79,7 +79,7 @@ Le [README du développement front-end](https://github.com/kernix/front-end-star
 Si le projet comporte développement front et middle, il faut: 
 
 1. **Créer** les dossiers `common` , `front` et `middle` pour le dossier `src/less/` et `src/js` (le dossier `common` n'est pas nécéssaire pour le dossier `src/js/`) 
-> Créer ses dossier permettent de séparer le processus de développement pour le middle et le front mais aussi de regrouper ce qui commun aux deux parties dans le dossier `common`.
+> Créer ses dossier permettent de séparer le processus de développement pour le middle et le front mais aussi de regrouper ce qui est commun aux deux parties dans le dossier `common`.
 
 2. **Renommer et dupliquer** les fichiers less et js
 > Il faudra renommer `theme.less` en `front.less` et dupliquer les fichiers qui conviennent pour le dossier `middle` dont le fichier principale sera `middle.less`. Idem pour le js.
