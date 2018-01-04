@@ -11,9 +11,9 @@ Le Starter Front-End est un outil qui permet rapidement d'installer un process d
 > brew install node
 * [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (3.9.x)
 > npm install gulp -g
-* [node-sass](http://lesscss.org) (v2.7.2)
+* [Less](http://lesscss.org) (v2.7.2)
 > npm install less -g
-* [Less](https://github.com/sass/node-sass) (v2.7.2)
+* [node-sass](https://github.com/sass/node-sass) (v4.7.2)
 > npm install node-sass -g
 * [Yarn](https://yarnpkg.com/en/docs/install) (>=0.27.5)
 > brew install yarn
