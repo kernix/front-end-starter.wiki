@@ -3,13 +3,13 @@ L'intégration se base sur le less de bootstrap par conséquent le starter utili
 ** Adapter les règles suivantes aux projets(framework, css) afin que l'intégration soit le plus clean **
 
 ## Hiérarchie des fichiers
->  Tout les fichiers du dossier /src/less/layouts doivent être des sections complètes d'intégration qui peut être réutiliser sur l'ensemble du site. Ex: header.less
+>  Tout les fichiers du dossier /src/less/layouts doivent être des sections complètes d'intégration qui peut être réutiliser sur l'ensemble du site. Ex: header.scss
 
 > Tout les fichiers du dossier /src/sass/components doivent être des composants de formes. Ex: buttons.scss
 
 > Le dossier /src/sass/mixins comprend tous les mixins. Ex: flex.scss
 
-> Tout les fichiers du dossier /src/sass/pages doivent être l'intégration des éléments spécifiques à la page. Ex: home.less
+> Tout les fichiers du dossier /src/sass/pages doivent être l'intégration des éléments spécifiques à la page. Ex: home.scss
 
 ## Commentaire CSS
 Conseils sur les commentaires :
