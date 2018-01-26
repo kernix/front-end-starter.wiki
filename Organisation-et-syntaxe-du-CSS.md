@@ -5,11 +5,11 @@ L'intégration se base sur le less de bootstrap par conséquent le starter utili
 ## Hiérarchie des fichiers
 >  Tout les fichiers du dossier /src/less/layouts doivent être des sections complètes d'intégration qui peut être réutiliser sur l'ensemble du site. Ex: header.less
 
-> Tout les fichiers du dossier /src/less/components doivent être des composants de formes. Ex: buttons.less
+> Tout les fichiers du dossier /src/sass/components doivent être des composants de formes. Ex: buttons.scss
 
-> Le dossier /src/less/mixins comprend tous les mixins. Ex: flex.less
+> Le dossier /src/sass/mixins comprend tous les mixins. Ex: flex.scss
 
-> Tout les fichiers du dossier /src/less/pages doivent être l'intégration des éléments spécifiques à la page. Ex: home.less
+> Tout les fichiers du dossier /src/sass/pages doivent être l'intégration des éléments spécifiques à la page. Ex: home.less
 
 ## Commentaire CSS
 Conseils sur les commentaires :
@@ -21,14 +21,14 @@ Ex: /* ---- Home ---- */
 
 Ex: // Title
 
-## Organisation du LESS
+## Organisation du SASS
 > Espacer les différents règles dans les fichiers less afin que le less soit claire et visible. 
 
 > Utiliser des **class** en priorité par rapport au attribut html.
 
 > Eviter d'utiliser la class du body mais créer plutôt une div avec la class home-wrap. 
 
-## Syntaxe LESS
+## Syntaxe sass
 
 * `<nom>-wrap ex: home-wrap`
 * `<nom>-section ex: search-section`
