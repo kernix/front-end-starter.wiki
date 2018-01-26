@@ -4,21 +4,21 @@ Le dossier **src/gulp/** contient les différentes fonctions gulp (less, webpack
 
 > Les tâches sont à adapter pour chaque projet en particulier pour le **chemin des fichiers** et **dupliquer des tâches**.
 
-## Less
-> La tâche **less** va créer un source map, compilé le less en rajoutant les autoprefixer et cleaner et minifier le css final. Elle alerte s'il y a une erreur de syntaxe.
+## SASS
+> La tâche **sass** va créer un source map, compilé le less en rajoutant les autoprefixer et cleaner et minifier le css final. Elle alerte s'il y a une erreur de syntaxe.
 Les fichiers finaux se retrouvent dans le dossier **dist/css/** et nommer **theme.min.css**.
 
 Ex:
 La tâche principale:
 ``
-gulp.task('less', function (cb) {
-  plugins.runSequence('less:front', cb);
+gulp.task('sass', function (cb) {
+  plugins.runSequence('sass:front', cb);
 });
 ``
 
 La sous tâche appelle la fonction less (src/gulp/less.js):
 ``
-gulp.task('less:front', require('./gulp/less')(gulp, plugins, 'theme', '../dist/css', false));
+gulp.task('sass:front', require('./gulp/sass')(gulp, plugins, 'theme', '../dist/css', false));
 ``
 
 ## Webpack
@@ -39,7 +39,7 @@ gulp.task('webpack:main', require('./gulp/webpack')(gulp, plugins, 'main', '../d
 ``
 
 ## Icon Font
-> La tâche **Icon Font** génère une font d'icone à partir des svg placer dans le dossier `src/fonts/iconfont/`. Cette tâche va aussi créer un fichier less: **src/less/components/iconfont.less**.
+> La tâche **Icon Font** génère une font d'icone à partir des svg placer dans le dossier `src/fonts/iconfont/`. Cette tâche va aussi créer un fichier sass: **src/less/components/_iconfont.sass**.
 
 LESS : pour récupérer l'icone dans un autre fichier less utiliser la règle `icon(nom_de_icon)`. Ex: .icon(kernix);
 
@@ -80,4 +80,4 @@ Lancer la tâche, favion de gulp.
 2. **Lancer la tâche et vérifier** si les fichiers ont été copiés.
 
 ## Watch
-> La tâche **watch** regarde s'il y a des modification sur les fichiers **less** et **js** et alerte s'il y a une erreur.
+> La tâche **watch** regarde s'il y a des modification sur les fichiers **sass** et **js** et alerte s'il y a une erreur.
