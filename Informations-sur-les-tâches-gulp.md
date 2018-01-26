@@ -1,6 +1,6 @@
 Le fichier principal est **gulpfile.js** qui regroupe l'ensemble des différentes tâches gulp.
 
-Le dossier **src/gulp/** contient les différentes fonctions gulp (less, webpack, favicon, ...).
+Le dossier **src/gulp/** contient les différentes fonctions gulp (sass, webpack, favicon, ...).
 
 > Les tâches sont à adapter pour chaque projet en particulier pour le **chemin des fichiers** et **dupliquer des tâches**.
 
