@@ -11,16 +11,14 @@ Le Starter Front-End est un outil qui permet rapidement d'installer un process d
 > brew install node
 * [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (3.9.x)
 > npm install gulp -g
-* [Less](http://lesscss.org) (v2.7.2)
-> npm install less -g
 * [node-sass](https://github.com/sass/node-sass) (v4.7.2)
 > npm install node-sass -g
 * [Yarn](https://yarnpkg.com/en/docs/install) (>=0.27.5)
 > brew install yarn
 
 ## Technologies et frameworks utilisés:
-- [Bootstrap](http://getbootstrap.com/) (v3.3.7)
-- [Jquery](http://getbootstrap.com/) (v3.2.1)
+- [Bootstrap](http://getbootstrap.com/) (v4.0.0)
+- [Jquery](http://getbootstrap.com/) (v3.3.1)
 
 ## Arborescence 
 ```
@@ -34,9 +32,9 @@ src/
 ├── fonts/
 ├── gulp/
 ├── img/
-├── less/
+├── sass/
 │   ├── ...
-│   ├── main.less
+│   ├── theme.less
 └── js/
     ├── main.js
     gulpfile.js
@@ -80,11 +78,11 @@ Le [README du développement front-end](https://github.com/kernix/front-end-star
 ### 4. Projet avec un middle et un front
 Si le projet comporte développement front et middle, il faut: 
 
-1. **Créer** les dossiers `common` , `front` et `middle` pour le dossier `src/less/` et `src/js` (le dossier `common` n'est pas nécéssaire pour le dossier `src/js/`) 
+1. **Créer** les dossiers `common` , `front` et `middle` pour le dossier `src/sass/` et `src/js` (le dossier `common` n'est pas nécéssaire pour le dossier `src/js/`) 
 > Créer ses dossier permettent de séparer le processus de développement pour le middle et le front mais aussi de regrouper ce qui est commun aux deux parties dans le dossier `common`.
 
 2. **Renommer et dupliquer** les fichiers less et js
-> Il faudra renommer `theme.less` en `front.less` et dupliquer les fichiers qui conviennent pour le dossier `middle` dont le fichier principale sera `middle.less`. Idem pour le js.
+> Il faudra renommer `theme.scss` en `front.scss` et dupliquer les fichiers qui conviennent pour le dossier `middle` dont le fichier principale sera `middle.scss`. Idem pour le js.
 
 3. **Modifier** le gulpfile.js
 >  Dupliquer et modifier les tâches `less` et `js` du `src/gulpfile.js`. Modifier aussi la tâche `watch`. 
