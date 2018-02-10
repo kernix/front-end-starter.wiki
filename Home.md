@@ -47,7 +47,7 @@ README.md
 ```
 * **dist**: dossier regroupant le CSS et JS (compilé et minifié) et les vendors.
 * **docs**: dossier de documentation sur les principaux composants du starter (Bouton, input,...) 
-* **src**: dossier regroupant l'ensemble des fonctionnalités pour le développement front-end (fonts, js, less, gulp-webpack, gulp, etc)
+* **src**: dossier regroupant l'ensemble des fonctionnalités pour le développement front-end (fonts, js, sass, gulp-webpack, gulp, etc)
 
 ## Installation
 > Le starter facilite le processus d'installation du développement Front-End afin qu'il s'adapte à n'importe quel type de projet.
@@ -82,8 +82,8 @@ Si le projet comporte développement front et middle, il faut:
 1. **Créer** les dossiers `common` , `front` et `middle` pour le dossier `src/sass/` et `src/js` (le dossier `common` n'est pas nécéssaire pour le dossier `src/js/`) 
 > Créer ses dossier permettent de séparer le processus de développement pour le middle et le front mais aussi de regrouper ce qui est commun aux deux parties dans le dossier `common`.
 
-2. **Renommer et dupliquer** les fichiers less et js
+2. **Renommer et dupliquer** les fichiers sass et js
 > Il faudra renommer `theme.scss` en `front.scss` et dupliquer les fichiers qui conviennent pour le dossier `middle` dont le fichier principale sera `middle.scss`. Idem pour le js.
 
 3. **Modifier** le gulpfile.js
->  Dupliquer et modifier les tâches `less` et `js` du `src/gulpfile.js`. Modifier aussi la tâche `watch`. 
+>  Dupliquer et modifier les tâches `sass` et `js` du `src/gulpfile.js`. Modifier aussi la tâche `watch`. 
