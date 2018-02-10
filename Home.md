@@ -9,7 +9,7 @@ Le Starter Front-End est un outil qui permet rapidement d'installer un process d
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 * [Node.js](https://nodejs.org/en/) (>=6.9.1)
 > brew install node
-* [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (3.9.x)
+* [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (4.0.0)
 > npm install gulp -g
 * [node-sass](https://github.com/sass/node-sass) (v4.7.2)
 > npm install node-sass -g
@@ -34,8 +34,9 @@ src/
 ├── img/
 ├── sass/
 │   ├── ...
-│   ├── theme.less
+│   ├── main.sass
 └── js/
+    ├── front.js
     ├── main.js
     gulpfile.js
     package-lock.json
