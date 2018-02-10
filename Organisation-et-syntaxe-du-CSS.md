@@ -1,9 +1,9 @@
-L'intégration se base sur le less de bootstrap par conséquent le starter utilise les variables de bootstrap afin qu'il est moins de surcharge css.
+L'intégration se base sur le sass de bootstrap par conséquent le starter utilise les variables de bootstrap afin qu'il est moins de surcharge css.
 
 ** Adapter les règles suivantes aux projets(framework, css) afin que l'intégration soit le plus clean **
 
 ## Hiérarchie des fichiers
->  Tout les fichiers du dossier /src/less/layouts doivent être des sections complètes d'intégration qui peut être réutiliser sur l'ensemble du site. Ex: header.scss
+>  Tout les fichiers du dossier /src/sass/layouts doivent être des sections complètes d'intégration qui peut être réutiliser sur l'ensemble du site. Ex: header.scss
 
 > Tout les fichiers du dossier /src/sass/components doivent être des composants de formes. Ex: buttons.scss
 
@@ -13,7 +13,7 @@ L'intégration se base sur le less de bootstrap par conséquent le starter utili
 
 ## Commentaire CSS
 Conseils sur les commentaires :
-> Ajouter à la première ligne d'un nouveau fichier less, le nom de la page en commentaire.
+> Ajouter à la première ligne d'un nouveau fichier sass, le nom de la page en commentaire.
 
 Ex: /* ---- Home ---- */
 
@@ -22,7 +22,7 @@ Ex: /* ---- Home ---- */
 Ex: // Title
 
 ## Organisation du SASS
-> Espacer les différents règles dans les fichiers less afin que le less soit claire et visible. 
+> Espacer les différents règles dans les fichiers sass afin que le sass soit claire et visible. 
 
 > Utiliser des **class** en priorité par rapport au attribut html.
 
