@@ -18,7 +18,7 @@ Le Starter Front-End est un outil qui permet rapidement d'installer un process d
 
 ## Technologies et frameworks utilisés:
 - [Bootstrap](http://getbootstrap.com/) (v4.0.0)
-- [Jquery](http://getbootstrap.com/) (v3.3.1)
+- [Jquery](https://jquery.com/) (v3.3.1)
 
 ## Arborescence 
 ```
@@ -34,7 +34,7 @@ src/
 ├── img/
 ├── sass/
 │   ├── ...
-│   ├── main.sass
+│   ├── main.scss
 └── js/
     ├── front.js
     ├── main.js
