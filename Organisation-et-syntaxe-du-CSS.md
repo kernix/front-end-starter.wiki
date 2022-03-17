@@ -22,7 +22,7 @@ Ex: /* ---- Home ---- */
 Ex: // Title
 
 ## Organisation du SASS
-> Espacer les différents règles dans les fichiers sass afin que le sass soit claire et visible. 
+> Espacer les différents règles dans les fichiers sass afin que le sass soit clair et visible. 
 
 > Utiliser des **class** en priorité par rapport au attribut html.
 
