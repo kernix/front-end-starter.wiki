@@ -1,24 +1,22 @@
 # Documentation du Starter Front-End
 ## Présentation
-Le Starter Front-End est un outil qui permet rapidement d'installer un process de développement front-end sur n'importe quel type de projet ou de commencer un projet d'intégration sous php.
+Le Starter Front-End est un outil qui permet rapidement d'installer un process de développement front-end sur n'importe quel type de projet ou de commencer un projet d'intégration sous PHP.
 > **Le starter a pour socle le framework [Bootstrap](http://getbootstrap.com/).**
 
 ## Prérequis
-* [Homebrew](https://brew.sh/index_fr.html) (>=6.9.1)
+* [Homebrew](https://brew.sh/index_fr.html)
 > Il est recommandé d'utiliser pour installer et gérer les packages pour macOS.
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-* [Node.js](https://nodejs.org/en/) (>=6.9.1)
+* [Node.js](https://nodejs.org/en/) (>=17.6.0)
 > brew install node
-* [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (4.0.0)
+* [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) (4.0.2)
 > npm install gulp -g
-* [node-sass](https://github.com/sass/node-sass) (v4.7.2)
-> npm install node-sass -g
-* [Yarn](https://yarnpkg.com/en/docs/install) (>=0.27.5)
+* [Yarn](https://yarnpkg.com/en/docs/install) (1.22.17)
 > brew install yarn
 
-## Technologies et frameworks utilisés:
-- [Bootstrap](http://getbootstrap.com/) (v4.0.0)
-- [Jquery](https://jquery.com/) (v3.3.1)
+## Technologies et frameworks utilisés :
+- [Bootstrap](http://getbootstrap.com/) (v5.1.3)
+- [Jquery](https://jquery.com/) (v3.6.0)
 
 ## Arborescence 
 ```
@@ -52,16 +50,16 @@ README.md
 ## Installation
 > Le starter facilite le processus d'installation du développement Front-End afin qu'il s'adapte à n'importe quel type de projet.
 
-Par défaut, le dossier `dist` est ignoré du git mais ne pas le faire pour le projet.
+Par défaut, le dossier `dist` est ignoré du git, mais ne pas le faire pour le projet.
 
 Les instructions suivantes sont des règles générales qui peuvent être adaptées au projet convenu.
 
 ### 1. README (Front-End) 
-Le [README du développement front-end](https://github.com/kernix/front-end-starter/blob/develop/README.md)  regroupe des informations générales pour gérer et installer le process d'intégration et des packages.
+Le [README du développement front-end](https://github.com/kernix/front-end-starter/blob/develop/README.md) regroupe des informations générales pour gérer et installer le process d'intégration et des packages.
 
 #### Instructions sur le [README](https://github.com/kernix/front-end-starter/blob/develop/README.md) pour un projet
 1. **Copier** le README du développement front-end à la place qui convient pour le projet.
-2. **Ajouter** au [README](https://github.com/kernix/boilerplates/tree/master/workflow) du projet (Lien du doc du README du projet [ici](https://drive.google.com/drive/folders/0B_8vajy_hJ_obmV6MWhFaVhiNFE)):
+2. **Ajouter** au [README](https://github.com/kernix/boilerplates/tree/master/workflow) du projet (Lien du doc du README du projet [ici](https://drive.google.com/drive/folders/0B_8vajy_hJ_obmV6MWhFaVhiNFE)) :
 	* Dans la section **Installation**, rajouter les instructions de la section **Start the project (Front-End)** du [README](https://github.com/kernix/front-end-starter/blob/develop/README.md) du front-end.
 	* Dans la section **Documentation**, rajouter la phrase :
 
@@ -77,7 +75,7 @@ Le [README du développement front-end](https://github.com/kernix/front-end-star
 3. **Lancer** `npm start` ou `npm run start:dev` pour voir si l'installation fonctionne.  
 
 ### 4. Projet avec un middle et un front
-Si le projet comporte développement front et middle, il faut: 
+Si le projet comporte développement front et middle, il faut : 
 
 1. **Créer** les dossiers `common` , `front` et `middle` pour le dossier `src/sass/` et `src/js` (le dossier `common` n'est pas nécéssaire pour le dossier `src/js/`) 
 > Créer ses dossier permettent de séparer le processus de développement pour le middle et le front mais aussi de regrouper ce qui est commun aux deux parties dans le dossier `common`.
